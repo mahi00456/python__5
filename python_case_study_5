@@ -1,0 +1,18 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# -----------------------------
+# 1. Generate Sample Student Data
+# -----------------------------
+np.random.seed(42)  # for reproducibility
+
+students = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9', 'S10']
+subjects = ['Math', 'Science', 'English', 'History', 'Computer']
+
+# Random scores between 40 and 100
+data = np.random.randint(40, 101, size=(len(students), len(subjects)))
+
+# Create DataFrame
+df = pd.DataFrame(data, index=students, columns=subjects)
+print("Student Exam Scores:\n",
